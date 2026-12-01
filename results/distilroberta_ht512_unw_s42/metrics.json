@@ -1,0 +1,185 @@
+{
+  "name": "distilroberta_ht512_unw_s42",
+  "family": "pretrained",
+  "model": "distilroberta",
+  "config": {
+    "name": "distilroberta_ht512_unw_s42",
+    "model": "distilroberta",
+    "max_len": 512,
+    "strategy": "head_tail",
+    "weighted": false,
+    "seed": 42,
+    "epochs": 3,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "schedule": "linear",
+    "warmup_frac": 0.06,
+    "patience": 2,
+    "batch_size": 16,
+    "accum_steps": 2,
+    "effective_batch_size": 32
+  },
+  "pretrained": {
+    "source": "huggingface.co/distilroberta-base",
+    "frozen_params": 0,
+    "new_params": "classification head (randomly initialized)"
+  },
+  "class_weights": null,
+  "n_params": 82121476,
+  "best_epoch": 3,
+  "epochs_run": 3,
+  "train_seconds": 950.4209837913513,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7572527239024639,
+      "train_macro_f1": 0.22996675456227592,
+      "val_loss": 0.6831688130696615,
+      "val_macro_f1": 0.2501129950014313,
+      "val_accuracy": 0.755,
+      "epoch_seconds": 316.26243925094604
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.667777311310172,
+      "train_macro_f1": 0.28101121812649776,
+      "val_loss": 0.6647527955373128,
+      "val_macro_f1": 0.29911068334122165,
+      "val_accuracy": 0.753,
+      "epoch_seconds": 316.3948349952698
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6186318596601487,
+      "train_macro_f1": 0.34158913945437197,
+      "val_loss": 0.6718272412618002,
+      "val_macro_f1": 0.3330645835221258,
+      "val_accuracy": 0.7546666666666667,
+      "epoch_seconds": 316.3820860385895
+    }
+  ],
+  "val_metrics": {
+    "macro_f1": 0.3330645835221258,
+    "accuracy": 0.7546666666666667,
+    "balanced_accuracy": 0.32332499726991065,
+    "per_class": {
+      "NTA": {
+        "precision": 0.7987111448066717,
+        "recall": 0.9360284318080853,
+        "f1": 0.8619349560237267,
+        "support": 2251
+      },
+      "YTA": {
+        "precision": 0.44891640866873067,
+        "recall": 0.2761904761904762,
+        "f1": 0.3419811320754717,
+        "support": 525
+      },
+      "ESH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 76
+      },
+      "NAH": {
+        "precision": 0.3076923076923077,
+        "recall": 0.08108108108108109,
+        "f1": 0.12834224598930483,
+        "support": 148
+      }
+    },
+    "confusion_matrix": [
+      [
+        2107,
+        129,
+        0,
+        15
+      ],
+      [
+        368,
+        145,
+        0,
+        12
+      ],
+      [
+        61,
+        15,
+        0,
+        0
+      ],
+      [
+        102,
+        34,
+        0,
+        12
+      ]
+    ]
+  },
+  "test_metrics": {
+    "macro_f1": 0.3226795247535158,
+    "accuracy": 0.7483333333333333,
+    "balanced_accuracy": 0.31489600202445384,
+    "per_class": {
+      "NTA": {
+        "precision": 0.7905838041431261,
+        "recall": 0.9324744557974234,
+        "f1": 0.8556869139828781,
+        "support": 2251
+      },
+      "YTA": {
+        "precision": 0.44155844155844154,
+        "recall": 0.2595419847328244,
+        "f1": 0.3269230769230769,
+        "support": 524
+      },
+      "ESH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 77
+      },
+      "NAH": {
+        "precision": 0.2702702702702703,
+        "recall": 0.06756756756756757,
+        "f1": 0.10810810810810811,
+        "support": 148
+      }
+    },
+    "confusion_matrix": [
+      [
+        2099,
+        131,
+        0,
+        21
+      ],
+      [
+        382,
+        136,
+        0,
+        6
+      ],
+      [
+        70,
+        7,
+        0,
+        0
+      ],
+      [
+        104,
+        34,
+        0,
+        10
+      ]
+    ]
+  },
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "gpu": "Tesla T4",
+    "transformers": "5.22.1"
+  }
+}

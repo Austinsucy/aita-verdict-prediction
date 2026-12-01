@@ -1,0 +1,5 @@
+,BiLSTM (scratch),Transformer (scratch),DistilRoBERTa (pretrained),gain vs. BiLSTM,gain vs. Transformer
+NTA,0.69,0.701,0.697,0.008,-0.003
+YTA,0.265,0.277,0.349,0.084,0.072
+ESH,0.078,0.086,0.13,0.052,0.044
+NAH,0.151,0.129,0.225,0.074,0.096

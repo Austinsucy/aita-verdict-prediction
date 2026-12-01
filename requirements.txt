@@ -1,0 +1,10 @@
+# Versions used on Google Colab (Python 3.13.18). PyTorch comes preinstalled on Colab.
+torch==2.14.1
+transformers==5.22.1
+datasets==4.8.5
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+pyarrow
+matplotlib
+tqdm

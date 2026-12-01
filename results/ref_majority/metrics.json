@@ -1,0 +1,134 @@
+{
+  "name": "ref_majority",
+  "family": "reference",
+  "model": "majority class",
+  "config": {
+    "predicts": "NTA"
+  },
+  "n_params": 0,
+  "train_seconds": 0.0,
+  "val_metrics": {
+    "macro_f1": 0.2143401256903447,
+    "accuracy": 0.7503333333333333,
+    "balanced_accuracy": 0.25,
+    "per_class": {
+      "NTA": {
+        "precision": 0.7503333333333333,
+        "recall": 1.0,
+        "f1": 0.8573605027613788,
+        "support": 2251
+      },
+      "YTA": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 525
+      },
+      "ESH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 76
+      },
+      "NAH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 148
+      }
+    },
+    "confusion_matrix": [
+      [
+        2251,
+        0,
+        0,
+        0
+      ],
+      [
+        525,
+        0,
+        0,
+        0
+      ],
+      [
+        76,
+        0,
+        0,
+        0
+      ],
+      [
+        148,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "test_metrics": {
+    "macro_f1": 0.2143401256903447,
+    "accuracy": 0.7503333333333333,
+    "balanced_accuracy": 0.25,
+    "per_class": {
+      "NTA": {
+        "precision": 0.7503333333333333,
+        "recall": 1.0,
+        "f1": 0.8573605027613788,
+        "support": 2251
+      },
+      "YTA": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 524
+      },
+      "ESH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 77
+      },
+      "NAH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 148
+      }
+    },
+    "confusion_matrix": [
+      [
+        2251,
+        0,
+        0,
+        0
+      ],
+      [
+        524,
+        0,
+        0,
+        0
+      ],
+      [
+        77,
+        0,
+        0,
+        0
+      ],
+      [
+        148,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "gpu": "Tesla T4",
+    "transformers": "5.22.1"
+  }
+}

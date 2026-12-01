@@ -1,0 +1,5 @@
+model,Q1 (n=700),Q2 (n=768),Q3 (n=753),Q4 (n=779)
+TF-IDF + LR,0.331,0.322,0.381,0.328
+BiLSTM (scratch),0.308,0.266,0.278,0.322
+Transformer (scratch),0.292,0.246,0.294,0.326
+DistilRoBERTa (pretrained),0.347,0.327,0.331,0.373

@@ -1,0 +1,23 @@
+{
+  "val_macro_f1": {
+    "distilroberta_ht512_w_s42": 0.3600713315105063,
+    "distilroberta_head256_w_s42": 0.32627581456947286,
+    "distilroberta_tail256_w_s42": 0.3188140379390949,
+    "distilroberta_ht256_w_s42": 0.32299564598843933,
+    "distilroberta_ht512_unw_s42": 0.3330645835221258
+  },
+  "best_input": {
+    "max_len": 512,
+    "strategy": "head_tail"
+  },
+  "final_config": {
+    "max_len": 512,
+    "strategy": "head_tail",
+    "weighted": true
+  },
+  "final_runs": [
+    "distilroberta_ht512_w_s42",
+    "distilroberta_ht512_w_s43",
+    "distilroberta_ht512_w_s44"
+  ]
+}

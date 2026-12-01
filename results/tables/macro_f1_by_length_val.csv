@@ -1,0 +1,10 @@
+run,≤256 (n=539),257–512 (n=1398),>512 (n=1063)
+bilstm_head256_s42,0.268,0.293,0.289
+bilstm_ht768_s42,0.294,0.291,0.289
+bilstm_ht768_unweighted_s42,0.301,0.324,0.286
+bilstm_tail256_s42,0.171,0.284,0.27
+distilroberta_head256_w_s42,0.298,0.332,0.314
+distilroberta_ht256_w_s42,0.304,0.34,0.287
+distilroberta_ht512_unw_s42,0.349,0.333,0.293
+distilroberta_ht512_w_s42,0.314,0.347,0.372
+distilroberta_tail256_w_s42,0.291,0.319,0.309

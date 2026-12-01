@@ -1,0 +1,6 @@
+run,input,weighted loss,best epoch,train min,val macro-F1,val acc,val F1 NTA,val F1 YTA,val F1 ESH,val F1 NAH
+distilroberta_ht512_w_s42,head_tail 512,True,2,15.7,0.36,0.602,0.748,0.333,0.096,0.264
+distilroberta_ht512_unw_s42,head_tail 512,False,3,15.8,0.333,0.755,0.862,0.342,0.0,0.128
+distilroberta_head256_w_s42,head 256,True,2,7.7,0.326,0.515,0.672,0.327,0.077,0.23
+distilroberta_ht256_w_s42,head_tail 256,True,3,7.7,0.323,0.465,0.605,0.343,0.109,0.235
+distilroberta_tail256_w_s42,tail 256,True,3,8.0,0.319,0.462,0.604,0.329,0.115,0.228

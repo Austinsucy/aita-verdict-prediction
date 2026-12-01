@@ -1,0 +1,5 @@
+run,input,weighted loss,best epoch,train min,val macro-F1,val acc,val F1 NTA,val F1 YTA,val F1 ESH,val F1 NAH
+bilstm_ht768_unweighted_s42,head_tail 768,False,6,11.5,0.316,0.698,0.82,0.318,0.0,0.126
+bilstm_ht768_s42,head_tail 768,True,1,5.4,0.308,0.597,0.753,0.261,0.06,0.158
+bilstm_head256_s42,head 256,True,1,1.6,0.295,0.579,0.727,0.321,0.0,0.132
+bilstm_tail256_s42,tail 256,True,1,1.8,0.291,0.533,0.692,0.293,0.038,0.14

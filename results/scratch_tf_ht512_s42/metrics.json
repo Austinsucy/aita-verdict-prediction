@@ -1,0 +1,193 @@
+{
+  "name": "scratch_tf_ht512_s42",
+  "family": "from_scratch",
+  "model": "scratch_tf",
+  "config": {
+    "name": "scratch_tf_ht512_s42",
+    "model": "scratch_tf",
+    "max_len": 512,
+    "strategy": "head_tail",
+    "seed": 42,
+    "weighted": true,
+    "epochs": 12,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "schedule": "linear",
+    "warmup_frac": 0.1,
+    "patience": 3
+  },
+  "class_weights": [
+    0.3332037627696991,
+    1.4289116859436035,
+    9.819967269897461,
+    5.0718512535095215
+  ],
+  "n_params": 16159492,
+  "pretrained": false,
+  "best_epoch": 1,
+  "epochs_run": 4,
+  "train_seconds": 279.2990746498108,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3817847310702005,
+      "train_macro_f1": 0.23837431002710577,
+      "val_loss": 1.1610291538238526,
+      "val_macro_f1": 0.30286098960089236,
+      "val_accuracy": 0.589,
+      "epoch_seconds": 63.942344188690186
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.323987161397934,
+      "train_macro_f1": 0.2612633964362594,
+      "val_loss": 1.3188144302368163,
+      "val_macro_f1": 0.2686441482968488,
+      "val_accuracy": 0.429,
+      "epoch_seconds": 66.28556728363037
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2586089963912963,
+      "train_macro_f1": 0.29167717543170374,
+      "val_loss": 1.2417190221150716,
+      "val_macro_f1": 0.2835420758392614,
+      "val_accuracy": 0.435,
+      "epoch_seconds": 84.58138251304626
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1978320957024893,
+      "train_macro_f1": 0.31864341303846316,
+      "val_loss": 1.1559900302886963,
+      "val_macro_f1": 0.29135781781371406,
+      "val_accuracy": 0.45866666666666667,
+      "epoch_seconds": 64.36955213546753
+    }
+  ],
+  "val_metrics": {
+    "macro_f1": 0.30286098960089236,
+    "accuracy": 0.589,
+    "balanced_accuracy": 0.3132248147263111,
+    "per_class": {
+      "NTA": {
+        "precision": 0.7946247464503042,
+        "recall": 0.6961350510884051,
+        "f1": 0.7421264503907175,
+        "support": 2251
+      },
+      "YTA": {
+        "precision": 0.2593703148425787,
+        "recall": 0.3295238095238095,
+        "f1": 0.2902684563758389,
+        "support": 525
+      },
+      "ESH": {
+        "precision": 0.035897435897435895,
+        "recall": 0.09210526315789473,
+        "f1": 0.05166051660516605,
+        "support": 76
+      },
+      "NAH": {
+        "precision": 0.12048192771084337,
+        "recall": 0.13513513513513514,
+        "f1": 0.12738853503184713,
+        "support": 148
+      }
+    },
+    "confusion_matrix": [
+      [
+        1567,
+        430,
+        139,
+        115
+      ],
+      [
+        281,
+        173,
+        41,
+        30
+      ],
+      [
+        51,
+        17,
+        7,
+        1
+      ],
+      [
+        73,
+        47,
+        8,
+        20
+      ]
+    ]
+  },
+  "test_metrics": {
+    "macro_f1": 0.2931146098016298,
+    "accuracy": 0.578,
+    "balanced_accuracy": 0.30734332099988926,
+    "per_class": {
+      "NTA": {
+        "precision": 0.789873417721519,
+        "recall": 0.693025322079076,
+        "f1": 0.7382867960246096,
+        "support": 2251
+      },
+      "YTA": {
+        "precision": 0.2246153846153846,
+        "recall": 0.2786259541984733,
+        "f1": 0.24872231686541738,
+        "support": 524
+      },
+      "ESH": {
+        "precision": 0.05188679245283019,
+        "recall": 0.14285714285714285,
+        "f1": 0.07612456747404844,
+        "support": 77
+      },
+      "NAH": {
+        "precision": 0.10429447852760736,
+        "recall": 0.11486486486486487,
+        "f1": 0.10932475884244373,
+        "support": 148
+      }
+    },
+    "confusion_matrix": [
+      [
+        1560,
+        431,
+        158,
+        102
+      ],
+      [
+        301,
+        146,
+        38,
+        39
+      ],
+      [
+        40,
+        21,
+        11,
+        5
+      ],
+      [
+        74,
+        52,
+        5,
+        17
+      ]
+    ]
+  },
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "gpu": "Tesla T4",
+    "transformers": "5.22.1"
+  }
+}
