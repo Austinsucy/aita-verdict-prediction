@@ -4,7 +4,7 @@ CSCI 167 Deep Learning course project.
 
 **Research question:** how much does language-model pretraining help on a subjective, noisy, imbalanced moral-judgment task, and does it help the rare classes (ESH, NAH) more than the common ones?
 
-**Report:** [`report.pdf`](report.pdf) describes the methods, results and discussion in full.
+**Report:** [`aita-verdict-prediction-report.pdf`](aita-verdict-prediction-report.pdf) describes the methods, results and discussion in full.
 
 **Task:** 4-class text classification. Given an r/AmItheAsshole post (title + body), predict its verdict: NTA, YTA, ESH or NAH. Macro-F1 is the primary metric because the classes are heavily imbalanced (75% NTA).
 
